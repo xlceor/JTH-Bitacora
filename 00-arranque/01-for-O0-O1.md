@@ -12,7 +12,7 @@ int suma(int *v, int n) {
 ```
 
 ## Prediction
-Nothing. I don't know anything about the ass and optimization, so I will keep expectating
+Nothing. I don't know anything about the asm and optimization, so I will keep expectating
 ## -O1 Output
 ```asm
 suma(int*, int):
